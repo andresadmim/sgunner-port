@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.c text
+*.h text
+*.md text
+*.yml text
+*.sh text
